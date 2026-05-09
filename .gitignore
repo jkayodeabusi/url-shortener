@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment — never push this to GitHub
+# It's huge (hundreds of files) and machine-specific
+venv/
+
+# Database file — contains real data, shouldn't be in version control
+*.db
+
+# Environment variables file — contains secrets, NEVER push this
+.env
+
+# Mac system file
+.DS_Store
